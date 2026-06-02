@@ -1,20 +1,10 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "Exhibition Crowd Simulator",
-  description: "AI-Powered Exhibition Crowd Simulation Platform",
+  title: "Dodecagon — 군중 흐름 스튜디오",
+  description:
+    "복셀 기반 군중 흐름 스튜디오: 실시간 경로 탐색, 혼잡 복셀, AI 군중 개입으로 전시장 방문객의 이동을 시뮬레이션합니다.",
 };
 
 export default function RootLayout({
@@ -23,11 +13,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="ko" data-direction="light">
+      <body>{children}</body>
     </html>
   );
 }
